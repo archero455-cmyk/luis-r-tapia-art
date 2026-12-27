@@ -1,0 +1,164 @@
+
+:root{--ink:#242722;--muted:#6d7169;--light:#f7f6f2;--ivory:#f0eee8;--paper:#fff;--line:#deddd6;--olive:#435047;--accent:#7b6f58}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--light);color:var(--ink);font:16px/1.65 "DM Sans",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}img{max-width:100%}
+.shell{max-width:1460px;width:100%;margin:0 auto;padding-inline:min(5.4%,78px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}h1,h2,h3,.brand-main{font-family:"Playfair Display",Georgia,serif;font-weight:500}h1,h2,h3,p{margin-top:0}
+.eyebrow{font-size:11px;letter-spacing:.19em;font-weight:700;color:#7e735d;margin:0 0 16px}
+.site-header{background:var(--paper);border-bottom:1px solid var(--line);position:relative;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:84px}
+.brand{display:flex;align-items:baseline;gap:13px;white-space:nowrap}
+.brand-main{font-size:27px}
+.brand-sub{font-size:10px;font-weight:700;letter-spacing:.27em;color:#756b57}
+.desktop-nav{display:flex;gap:39px;align-items:center}
+.desktop-nav a,.cart-caption{font-size:13px;color:#4f544e}
+.desktop-nav a:hover,.quiet-link:hover,.text-link:hover{color:#8a7560}
+.header-actions{display:flex;align-items:center;gap:12px}
+.header-actions paypal-cart-button{display:block;min-width:54px}
+.menu-toggle{display:none;background:none;border:0;font-size:23px}
+.mobile-nav{border-top:1px solid var(--line);padding:12px 5.4% 18px;gap:15px;flex-direction:column}
+.mobile-nav:not([hidden]){display:flex}
+.mobile-nav a{padding:5px 0}
+.hero{background:#eaece7}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(32px,6vw,90px);align-items:center;padding-top:75px;padding-bottom:76px}
+.hero-copy h1{font-size:clamp(52px,5.8vw,88px);line-height:1.09;letter-spacing:-.035em;margin-bottom:22px}
+.hero-copy h1 em{font-weight:400;color:var(--olive)}
+.hero-copy>p:not(.eyebrow){font-size:17px;color:#555d55;max-width:525px;line-height:1.82}
+.hero-links{display:flex;align-items:center;gap:26px;margin-top:32px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:13px 25px;min-height:48px;font-weight:700;font-size:12px;letter-spacing:.04em;transition:background .2s}
+.button-dark{background:var(--olive);color:white;border:1px solid var(--olive)}
+.button-dark:hover{background:#252f28}
+.button-outline{border:1px solid var(--ink);background:transparent}
+.button-outline:hover{background:var(--ink);color:white}
+.quiet-link{font-size:13px;border-bottom:1px solid #8a9189;padding:10px 0}
+.hero-fact{display:flex;gap:22px;margin-top:75px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6f796f}
+.hero-fact span+span:before{content:'·';margin-right:22px}
+.hero-art{min-width:0}
+.hero-art>a{display:block;box-shadow:16px 16px 0 #d8dcd4}
+.hero-art-caption{display:flex;justify-content:space-between;gap:10px;padding:21px 5px 0;font-size:12px}
+.hero-art-caption span:first-child{font-size:10px;font-weight:700;letter-spacing:.16em;color:#737c70}
+.artist-band{background:#f0ede6}
+.artist-copy p:not(.eyebrow){max-width:700px;color:#62645e;font-size:16px;line-height:1.85;margin-top:22px}
+.contact{padding-top:105px;padding-bottom:120px;text-align:center}
+.contact h2{margin-bottom:21px}
+.contact>p:not(.eyebrow){max-width:630px;color:var(--muted);margin:0 auto 27px}
+.site-footer{background:#242c26;color:#f5f3ed}
+.footer-inner{padding-top:39px;padding-bottom:39px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.footer-title{font:500 24px "Playfair Display",serif}
+.footer-inner p{font-size:12px;color:#bec6bc;margin:7px 0}
+.footer-right{display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-size:12px;color:#ced3cb}
+.product-page{padding-top:33px;padding-bottom:70px}
+.breadcrumbs{font-size:12px;color:#85897f;margin-bottom:38px}
+.breadcrumbs span{margin:0 9px}
+.breadcrumbs a:hover{color:var(--ink)}
+.product-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.83fr);gap:clamp(30px,6vw,84px);align-items:start}
+.product-info{padding:18px 0 0}
+.product-info h1{font-size:clamp(44px,4.4vw,70px);line-height:1.08;margin-bottom:25px}
+.details-line{width:60px;border-top:2px solid var(--olive);margin:0 0 22px}
+.product-descriptor{color:#62655f;font-size:16px}
+.product-specs{border-top:1px solid var(--line);margin:28px 0 30px}
+.product-specs div{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid var(--line)}
+.product-specs dt{font-size:12px;color:var(--muted)}
+.product-specs dd{font-size:13px;font-weight:600;text-align:right;margin:0}
+.product-purchase{border:1px solid var(--line);background:white;padding:25px 27px 20px}
+.product-price{font-size:27px;font-weight:700;margin:0 0 12px}
+.product-purchase paypal-add-to-cart-button{display:block;min-height:45px}
+.checkout-note{font-size:12px;color:var(--muted);margin:14px 0 0}
+.product-bottom{margin-top:65px}
+
+.hero-art{width:min(100%,440px);justify-self:center}
+.hero-art img,.product-photo img{display:block;width:100%;height:auto}
+.product-photo img{max-height:78vh;object-fit:contain}
+.product-photo a{display:block;cursor:zoom-in}
+.product-info,.product-purchase,.hero-copy,.header-actions,.product-photo{min-width:0}
+.product-purchase>*{max-width:100%}
+.product-info h1{overflow-wrap:anywhere}
+.collection{padding-block:clamp(32px,4vw,64px) 80px}
+.section-heading,.toolbar,.work-action{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.section-heading{align-items:end;margin-bottom:24px}
+.section-heading h2,.artist-copy h2,.contact h2{font-size:clamp(36px,4vw,58px);line-height:1.13;margin:0}
+.section-heading>p{max-width:365px;color:#555d55;font-size:1rem;margin:0}
+.toolbar{border-top:1px solid var(--line);padding:18px 0 26px}
+.filter-tabs{display:flex;gap:6px}
+.filter{border:0;padding:10px 16px;background:none;font-size:.9rem;min-height:44px;color:var(--olive)}
+.filter:hover{background:var(--ivory)}
+.filter.active{background:var(--olive);color:white}
+.filter span{font-size:.8rem;margin-left:5px}
+.search{width:min(310px,100%)}
+.search input{width:100%;padding:9px 12px;border:1px solid #c8cdc6;background:white;color:var(--ink);border-radius:0}
+:focus-visible{outline:3px solid #8a6430;outline-offset:4px}
+.art-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px clamp(16px,2vw,30px);container-type:inline-size}
+.art-card{grid-column:span 3;min-width:0}
+.landscape{grid-column:span 4}
+.landscape[data-category="inquiry"]{grid-column:span 6}
+.work-link{display:flex;flex-direction:column;height:100%}
+.work-link img{display:block;width:100%;height:auto;object-fit:contain}
+.work-link h3{font-size:clamp(1.25rem,1.6vw,1.5rem);line-height:1.23;margin:16px 0 6px;text-wrap:balance}
+.work-link p{font-size:.875rem;line-height:1.5;color:#575e56;margin-bottom:18px}
+.work-action{margin-top:auto;border-top:1px solid var(--line);padding-top:13px;gap:6px;flex-wrap:wrap;font-size:.9rem}
+.work-action span{color:var(--olive);font-size:.875rem;text-decoration:underline;text-underline-offset:4px}
+.work-link:hover h3,.work-link:hover .work-action span{color:#845c30}
+.searching .art-card{grid-column:span 4}
+.searching img{aspect-ratio:1/1}
+.gallery-note{font-size:.9rem;color:#565c54;margin:42px 0 0;border-top:1px solid var(--line);padding-top:20px}
+.no-results{text-align:center;padding:50px 0}
+.artist-grid{padding-block:72px}
+.artist-copy{max-width:700px;margin:auto;text-align:center}
+.contact h2{margin-bottom:20px}
+.eyebrow,.hero-fact,.hero-art-caption span:first-child,.brand-sub{font-size:.75rem}
+.button,.quiet-link,.desktop-nav a{font-size:.875rem}
+@media(min-width:1051px){
+  .art-grid:not(.searching) .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
+}
+@media(max-width:1050px){
+  .art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .art-grid .art-card{grid-column:auto}
+  .art-grid img{aspect-ratio:1/1}
+  .desktop-nav{gap:20px}
+  .hero-copy h1{font-size:clamp(42px,5.6vw,58px)}
+  .hero-fact{margin-top:30px;flex-wrap:wrap;gap:6px}
+  .hero-fact span+span:before{content:none}
+}
+@media(max-width:800px){
+  .desktop-nav{display:none}
+  .menu-toggle{display:block;padding:5px;color:var(--ink)}
+  .hero-grid,.product-layout{grid-template-columns:minmax(0,1fr);gap:32px}
+  .hero-grid{padding-block:40px 48px}
+  .hero-copy h1{font-size:clamp(38px,10vw,60px)}
+  .hero-fact{display:none}
+  .section-heading{display:block}
+  .section-heading>p{margin-top:12px;max-width:100%}
+  .toolbar{align-items:stretch;flex-direction:column;gap:14px;padding-block:14px 20px}
+  .search{width:100%}
+  .product-info{padding:0}
+  .product-info h1{font-size:clamp(32px,8vw,46px)}
+  .header-inner{gap:10px;min-height:74px}
+  .brand{flex-direction:column;gap:4px;line-height:1.15}
+  .brand-main{font-size:22px}
+  .brand-sub{font-size:10px}
+  .artist-grid,.contact{padding-block:56px}
+  .footer-right{gap:14px}
+}
+@media(max-width:600px){
+  .art-grid{grid-template-columns:minmax(0,1fr);row-gap:36px}
+  .art-grid img{aspect-ratio:auto}
+  .work-link h3{font-size:1.5rem}
+  .filter-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+  .filter{padding:8px 2px;font-size:.875rem}
+  .filter span{margin-left:3px}
+  .header-actions{gap:5px}
+  .hero-links{gap:16px;margin-top:20px}
+  .hero-art-caption{flex-direction:column;gap:0}
+  .hero-art>a{box-shadow:8px 8px 0 #d8dcd4}
+  .product-page{padding-top:22px}
+  .product-purchase{padding:16px}
+  .breadcrumbs{margin-bottom:22px}
+  .product-bottom{margin-top:30px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* The page already shows the full painting. Keep PayPal’s description and cart controls. */
+.product-purchase paypal-add-to-cart-button .hero-container,
+.product-purchase paypal-add-to-cart-button .thumbnail-container{display:none}
+.product-purchase:has(paypal-add-to-cart-button .item-header)>.product-price{display:none}
+.product-purchase paypal-add-to-cart-button [id^="paypal-form-fields-container-"]{margin-block:0}
+.product-purchase paypal-add-to-cart-button [id^="paypal-form-fields-container-"]>div:has(>.hero-container){display:none}
