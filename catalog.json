@@ -1,5 +1,17 @@
 [
   {
+    "slug": "dental_scared",
+    "title": "Dental Scare",
+    "medium": "Original painting on canvas",
+    "size": "18 × 24 in",
+    "year": "",
+    "extra": "",
+    "price": 200,
+    "paypal": "FCB24S6ARS9LU",
+    "type": "shop",
+    "photo": "assets/dental_scared.webp"
+  },
+  {
     "slug": "the-legendary-voodoo-child",
     "title": "The Legendary Voodoo Child",
     "medium": "Original painting on canvas",
@@ -9,19 +21,7 @@
     "price": 800,
     "paypal": "XKKPZL4QJXKEE",
     "type": "shop",
-    "photo": "images/the-legendary-voodoo-child.jpg"
-  },
-  {
-    "slug": "the-face-of-progress",
-    "title": "The Face Of Progress",
-    "medium": "Original painting",
-    "size": "47 × 31 in",
-    "year": "",
-    "extra": "",
-    "price": 500,
-    "paypal": "AJF43S8CUVQ8W",
-    "type": "shop",
-    "photo": "images/the-face-of-progress.jpg"
+    "photo": "assets/the-legendary-voodoo-child.webp"
   },
   {
     "slug": "the-guitarist",
@@ -33,31 +33,7 @@
     "price": 250,
     "paypal": "M6YBXDRSSQ5JY",
     "type": "shop",
-    "photo": "images/the-guitarist.jpg"
-  },
-  {
-    "slug": "beauty-on-the-beach",
-    "title": "Beauty On The Beach",
-    "medium": "Oceana Beach Collection · Acrylic on canvas",
-    "size": "50 × 33 in",
-    "year": "2026",
-    "extra": "",
-    "price": 400,
-    "paypal": "B98DTZ7HMZLP4",
-    "type": "shop",
-    "photo": "images/beauty-on-the-beach.jpg"
-  },
-  {
-    "slug": "at-the-moment-of-impact",
-    "title": "At the Moment of Impact",
-    "medium": "Original mixed media painting",
-    "size": "20 × 24 in",
-    "year": "",
-    "extra": "",
-    "price": 300,
-    "paypal": "B7A382AVPZ3LA",
-    "type": "shop",
-    "photo": "images/at-the-moment-of-impact.jpg"
+    "photo": "assets/the-guitarist.webp"
   },
   {
     "slug": "saxophone-player",
@@ -69,19 +45,43 @@
     "price": 300,
     "paypal": "24BT8S6H4BQK8",
     "type": "shop",
-    "photo": "images/saxophone-player.jpg"
+    "photo": "assets/saxophone-player.webp"
   },
   {
-    "slug": "ocean-front",
-    "title": "Ocean Front",
-    "medium": "Mixed media",
-    "size": "45 × 37 in",
+    "slug": "the-face-of-progress",
+    "title": "The Face Of Progress",
+    "medium": "Original painting",
+    "size": "47 × 31 in",
     "year": "",
     "extra": "",
-    "price": null,
-    "paypal": null,
-    "type": "inquiry",
-    "photo": "images/ocean-front.jpg"
+    "price": 500,
+    "paypal": "AJF43S8CUVQ8W",
+    "type": "shop",
+    "photo": "assets/the-face-of-progress.webp"
+  },
+  {
+    "slug": "beauty-on-the-beach",
+    "title": "Beauty On The Beach",
+    "medium": "Oceana Beach Collection · Acrylic on canvas",
+    "size": "50 × 33 in",
+    "year": "2026",
+    "extra": "",
+    "price": 400,
+    "paypal": "B98DTZ7HMZLP4",
+    "type": "shop",
+    "photo": "assets/beauty-on-the-beach.webp"
+  },
+  {
+    "slug": "at-the-moment-of-impact",
+    "title": "At the Moment of Impact",
+    "medium": "Original mixed media painting",
+    "size": "20 × 24 in",
+    "year": "",
+    "extra": "",
+    "price": 300,
+    "paypal": "B7A382AVPZ3LA",
+    "type": "shop",
+    "photo": "assets/at-the-moment-of-impact.webp"
   },
   {
     "slug": "floridas-musician-saxophonist",
@@ -93,7 +93,19 @@
     "price": null,
     "paypal": null,
     "type": "inquiry",
-    "photo": "images/floridas-musician-saxophonist.jpg"
+    "photo": "assets/floridas-musician-saxophonist.webp"
+  },
+  {
+    "slug": "ocean-front",
+    "title": "Ocean Front",
+    "medium": "Mixed media",
+    "size": "45 × 37 in",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "inquiry",
+    "photo": "assets/ocean-front.webp"
   },
   {
     "slug": "flamingo-bird",
@@ -105,6 +117,6 @@
     "price": null,
     "paypal": null,
     "type": "inquiry",
-    "photo": "images/flamingo-bird.jpg"
+    "photo": "assets/flamingo-bird.webp"
   }
 ]
