@@ -106,8 +106,13 @@
 .contact h2{margin-bottom:20px}
 .eyebrow,.hero-fact,.hero-art-caption span:first-child,.brand-sub{font-size:.75rem}
 .button,.quiet-link,.desktop-nav a{font-size:.875rem}
+.portrait-row{display:contents}
 @media(min-width:1051px){
-  .art-grid:not(.searching) .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
+  .art-grid:not(.searching) .portrait-row:has([data-category="shop"]:not([hidden])){
+    grid-column:1/-1;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:inherit
+  }
+  .art-grid:not(.searching) .portrait-row .art-card{grid-column:auto}
+  .art-grid:not(.searching) > .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
 }
 @media(max-width:1050px){
   .art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
