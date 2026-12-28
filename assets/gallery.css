@@ -121,6 +121,12 @@
   .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card{grid-column:span 4}
   .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card:nth-child(-n+4 of :not([hidden])){grid-column:span 3}
   .art-grid:not(.searching) .portrait-row:has(> :nth-child(8 of :not([hidden]))) > .art-card{grid-column:span 3}
+  /* Keep the five recent paintings together, followed by four portraits. */
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(9 of :not([hidden]))){
+    grid-template-columns:repeat(20,minmax(0,1fr))
+  }
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(9 of :not([hidden]))) > .art-card:nth-child(n of :not([hidden])){grid-column:span 5}
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(9 of :not([hidden]))) > .art-card:nth-child(-n+5 of :not([hidden])){grid-column:span 4}
   .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card{grid-column:span 3}
   .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card img{height:auto;aspect-ratio:3/4}
   .art-grid:not(.searching) > .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
