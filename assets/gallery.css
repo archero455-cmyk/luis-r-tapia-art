@@ -119,7 +119,8 @@
     grid-template-columns:repeat(12,minmax(0,1fr))
   }
   .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card{grid-column:span 4}
-  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card:nth-child(-n+4){grid-column:span 3}
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card:nth-child(-n+4 of :not([hidden])){grid-column:span 3}
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(8 of :not([hidden]))) > .art-card{grid-column:span 3}
   .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card{grid-column:span 3}
   .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card img{height:auto;aspect-ratio:3/4}
   .art-grid:not(.searching) > .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
@@ -233,7 +234,7 @@ paypal-add-to-cart-button[data-id="ZTV3LP3NK8BQQ"] .item-description{display:non
   .gallery-first .art-card.landscape{grid-column:1/-1}
   .gallery-first .art-card.landscape .work-action{flex-direction:row;align-items:center}
   .gallery-first .art-card.landscape h3{font-size:1.4rem}
-  .gallery-first .art-grid:not(.searching) .portrait-row > .art-card:last-child:nth-child(odd){grid-column:1/-1}
+  .gallery-first .art-grid:not(.searching) .portrait-row > .art-card:last-child:nth-child(odd of :not([hidden])){grid-column:1/-1}
   .gallery-first .art-grid:not(.searching) > .landscape[data-category="inquiry"]{order:1}
 
 }
