@@ -111,8 +111,15 @@
   .art-grid:not(.searching) .portrait-row:has([data-category="shop"]:not([hidden])){
     grid-column:1/-1;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:inherit
   }
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(6 of :not([hidden]))){
+    grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))
+  }
   .art-grid:not(.searching) .portrait-row .art-card{grid-column:auto}
   .art-grid:not(.searching) > .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
+}
+@media(min-width:1051px){
+  .collection:has([data-filter="inquiry"].active) .art-grid:not(.searching) .art-card{grid-column:span 3}
+  .collection:has([data-filter="inquiry"].active) .art-grid:not(.searching) .art-card img{height:auto;aspect-ratio:3/4}
 }
 @media(max-width:1050px){
   .art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
