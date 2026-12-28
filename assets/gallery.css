@@ -115,6 +115,13 @@
     grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))
   }
   .art-grid:not(.searching) .portrait-row .art-card{grid-column:auto}
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))){
+    grid-template-columns:repeat(12,minmax(0,1fr))
+  }
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card{grid-column:span 3}
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card:nth-child(-n+3){grid-column:span 4}
+  .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card{grid-column:span 3}
+  .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card img{height:auto;aspect-ratio:3/4}
   .art-grid:not(.searching) > .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
 }
 @media(max-width:1050px){
@@ -173,3 +180,6 @@
 
 /* The description for this PayPal listing repeats the title, price and artist details above. */
 paypal-add-to-cart-button[data-id="ZTV3LP3NK8BQQ"] .item-description{display:none}
+
+/* The artwork description is shown above the purchase panel. */
+.artwork-with-description paypal-add-to-cart-button .item-description{display:none}
