@@ -118,8 +118,8 @@
   .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))){
     grid-template-columns:repeat(12,minmax(0,1fr))
   }
-  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card{grid-column:span 3}
-  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card:nth-child(-n+3){grid-column:span 4}
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card{grid-column:span 4}
+  .art-grid:not(.searching) .portrait-row:has(> :nth-child(7 of :not([hidden]))) > .art-card:nth-child(-n+4){grid-column:span 3}
   .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card{grid-column:span 3}
   .art-grid:not(.searching):has(> .portrait-row > [data-category="inquiry"]:not([hidden])):not(:has([data-category="shop"]:not([hidden]))) .art-card img{height:auto;aspect-ratio:3/4}
   .art-grid:not(.searching) > .art-card[data-category="inquiry"] img{height:calc((50cqw - clamp(16px,2vw,30px) / 2) * .75)}
@@ -183,3 +183,57 @@ paypal-add-to-cart-button[data-id="ZTV3LP3NK8BQQ"] .item-description{display:non
 
 /* The artwork description is shown above the purchase panel. */
 .artwork-with-description paypal-add-to-cart-button .item-description{display:none}
+
+/* Collection-first home page */
+.featured-label{display:inline-block;font:600 10px/1.4 "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.1em;color:#715b35;vertical-align:middle;margin-left:6px}
+@media(max-width:600px){.featured-label{display:block;margin:4px 0 0}}
+.gallery-first{padding-top:clamp(20px,2.1vw,34px)}
+.gallery-first .section-heading{margin-bottom:clamp(14px,1.2vw,20px);align-items:center}
+.gallery-first h1,.spotlight h2{margin:0;font-size:clamp(36px,4.2vw,62px);letter-spacing:-.035em;line-height:1.12}
+.gallery-first .section-heading>p{max-width:320px;font-size:.94rem;line-height:1.55}
+.gallery-first .toolbar{padding:12px 0 18px}
+.spotlight .hero-grid{max-width:1160px;padding-block:48px}
+.spotlight .hero-art{width:min(100%,300px)}
+.spotlight h2{margin-bottom:18px}
+.spotlight .hero-links{margin-top:24px}
+@media(min-width:1051px) and (max-height:820px){
+  .gallery-first{padding-top:18px}
+  .gallery-first h1{font-size:46px}
+  .gallery-first .section-heading{margin-bottom:12px}
+  .gallery-first .toolbar{padding:10px 0 16px}
+  .gallery-first .work-link h3{margin-top:12px}
+  .gallery-first .work-link p{margin-bottom:12px}
+}
+@media(min-width:801px){
+  .gallery-first .section-heading>p{text-align:right;text-wrap:balance}
+}
+@media(max-width:1050px){
+  .gallery-first .portrait-row img{aspect-ratio:3/4}
+}
+@media(min-width:701px) and (max-width:1050px){
+  .gallery-first .art-grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:34px}
+}
+@media(max-width:800px){
+  .gallery-first .section-heading>p{display:none}
+  .gallery-first .toolbar{gap:10px;padding:12px 0 18px}
+  .gallery-first .search input{font-size:16px}
+  .gallery-first .filter-tabs{display:grid;grid-template-columns:repeat(3,1fr)}
+  .spotlight .hero-grid{grid-template-columns:1fr;padding-block:36px}
+  .spotlight .hero-art{grid-row:1;width:min(72%,240px)}
+}
+@media(max-width:600px){
+  .gallery-first{padding:22px 4.2% 48px}
+  .gallery-first h1{font-size:clamp(30px,8.6vw,40px)}
+  .gallery-first .section-heading{margin-bottom:14px}
+  .gallery-first .art-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
+  .gallery-first .work-link h3{font-size:clamp(17px,4.8vw,22px);margin:11px 0 5px;line-height:1.22;overflow-wrap:anywhere}
+  .gallery-first .work-link p{font-size:.8rem;line-height:1.45;margin-bottom:12px}
+  .gallery-first .work-action{align-items:flex-start;flex-direction:column;gap:3px;padding-top:8px;font-size:.85rem}
+  .gallery-first .work-action span{font-size:.82rem}
+  .gallery-first .art-card.landscape{grid-column:1/-1}
+  .gallery-first .art-card.landscape .work-action{flex-direction:row;align-items:center}
+  .gallery-first .art-card.landscape h3{font-size:1.4rem}
+  .gallery-first .art-grid:not(.searching) .portrait-row > .art-card:last-child:nth-child(odd){grid-column:1/-1}
+  .gallery-first .art-grid:not(.searching) > .landscape[data-category="inquiry"]{order:1}
+
+}
