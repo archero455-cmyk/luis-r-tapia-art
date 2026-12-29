@@ -130,6 +130,19 @@
     "collection": "Food & Still Life Collection"
   },
   {
+    "slug": "apples-and-daisies",
+    "title": "Apples and Daisies",
+    "medium": "Original painting",
+    "size": "",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "donated",
+    "photo": "assets/apples-and-daisies.jpg",
+    "collection": "Food & Still Life Collection"
+  },
+  {
     "slug": "beauty-on-the-beach",
     "title": "Beauty On The Beach",
     "medium": "Acrylic on canvas",
