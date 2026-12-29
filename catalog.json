@@ -1,17 +1,5 @@
 [
   {
-    "slug": "in-crust-we-trust",
-    "title": "A Taste for Pizza",
-    "medium": "Original painting",
-    "size": "24 × 30 in",
-    "year": "",
-    "extra": "",
-    "price": 500,
-    "paypal": "QNWX68SRV5862",
-    "type": "shop",
-    "photo": "assets/in-crust-we-trust.webp"
-  },
-  {
     "slug": "the-heartbeat-of-merengue",
     "title": "The Heartbeat of Merengue",
     "medium": "Original painting",
@@ -21,55 +9,8 @@
     "price": 300,
     "paypal": "9V8QVX6EZSLHU",
     "type": "shop",
-    "photo": "assets/the-heartbeat-of-merengue.webp"
-  },
-  {
-    "slug": "oranges-by-the-window",
-    "title": "Oranges by the Window",
-    "medium": "Original painting",
-    "size": "24 × 18 in",
-    "year": "",
-    "extra": "",
-    "price": 400,
-    "paypal": "RRJPTKN2VG58N",
-    "type": "shop",
-    "photo": "assets/oranges-by-the-window.webp"
-  },
-  {
-    "slug": "bread-olives-and-rosemary",
-    "title": "Bread, Olives and Rosemary",
-    "medium": "Original painting",
-    "size": "16 × 20 in",
-    "year": "",
-    "extra": "",
-    "price": 300,
-    "paypal": "ZTV3LP3NK8BQQ",
-    "type": "shop",
-    "photo": "assets/bread-olives-and-rosemary.webp"
-  },
-  {
-    "slug": "daisies-before-breakfast",
-    "title": "Daisies Before Breakfast",
-    "medium": "Original painting",
-    "size": "16 × 20 in",
-    "year": "",
-    "extra": "",
-    "price": 300,
-    "paypal": "BUNSRWFHAG2L6",
-    "type": "shop",
-    "photo": "assets/daisies-before-breakfast.webp"
-  },
-  {
-    "slug": "dental_scared",
-    "title": "Dental Scare",
-    "medium": "Original painting on canvas",
-    "size": "18 × 24 in",
-    "year": "",
-    "extra": "",
-    "price": 175,
-    "paypal": "FCB24S6ARS9LU",
-    "type": "shop",
-    "photo": "assets/dental_scared.webp"
+    "photo": "assets/the-heartbeat-of-merengue.webp",
+    "collection": "Musicians Collection"
   },
   {
     "slug": "the-legendary-voodoo-child",
@@ -81,7 +22,8 @@
     "price": 800,
     "paypal": "XKKPZL4QJXKEE",
     "type": "shop",
-    "photo": "assets/the-legendary-voodoo-child.webp"
+    "photo": "assets/the-legendary-voodoo-child.webp",
+    "collection": "Musicians Collection"
   },
   {
     "slug": "the-guitarist",
@@ -93,7 +35,8 @@
     "price": 250,
     "paypal": "M6YBXDRSSQ5JY",
     "type": "shop",
-    "photo": "assets/the-guitarist.webp"
+    "photo": "assets/the-guitarist.webp",
+    "collection": "Musicians Collection"
   },
   {
     "slug": "saxophone-player",
@@ -105,7 +48,125 @@
     "price": 300,
     "paypal": "24BT8S6H4BQK8",
     "type": "shop",
-    "photo": "assets/saxophone-player.webp"
+    "photo": "assets/saxophone-player.webp",
+    "collection": "Musicians Collection"
+  },
+  {
+    "slug": "floridas-musician-saxophonist",
+    "title": "Florida’s Musician Saxophonist",
+    "medium": "Mixed media",
+    "size": "18 × 24 in",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "sold",
+    "photo": "assets/floridas-musician-saxophonist.webp",
+    "collection": "Musicians Collection"
+  },
+  {
+    "slug": "in-crust-we-trust",
+    "title": "A Taste for Pizza",
+    "medium": "Original painting",
+    "size": "24 × 30 in",
+    "year": "",
+    "extra": "",
+    "price": 500,
+    "paypal": "QNWX68SRV5862",
+    "type": "shop",
+    "photo": "assets/in-crust-we-trust.webp",
+    "collection": "Food & Still Life Collection"
+  },
+  {
+    "slug": "oranges-by-the-window",
+    "title": "Oranges by the Window",
+    "medium": "Original painting",
+    "size": "24 × 18 in",
+    "year": "",
+    "extra": "",
+    "price": 400,
+    "paypal": "RRJPTKN2VG58N",
+    "type": "shop",
+    "photo": "assets/oranges-by-the-window.webp",
+    "collection": "Food & Still Life Collection"
+  },
+  {
+    "slug": "bread-olives-and-rosemary",
+    "title": "Bread, Olives and Rosemary",
+    "medium": "Original painting",
+    "size": "16 × 20 in",
+    "year": "",
+    "extra": "",
+    "price": 300,
+    "paypal": "ZTV3LP3NK8BQQ",
+    "type": "shop",
+    "photo": "assets/bread-olives-and-rosemary.webp",
+    "collection": "Food & Still Life Collection"
+  },
+  {
+    "slug": "daisies-before-breakfast",
+    "title": "Daisies Before Breakfast",
+    "medium": "Original painting",
+    "size": "16 × 20 in",
+    "year": "",
+    "extra": "",
+    "price": 300,
+    "paypal": "BUNSRWFHAG2L6",
+    "type": "shop",
+    "photo": "assets/daisies-before-breakfast.webp",
+    "collection": "Food & Still Life Collection"
+  },
+  {
+    "slug": "beauty-on-the-beach",
+    "title": "Beauty On The Beach",
+    "medium": "Acrylic on canvas",
+    "size": "50 × 33 in",
+    "year": "2026",
+    "extra": "",
+    "price": 400,
+    "paypal": "B98DTZ7HMZLP4",
+    "type": "shop",
+    "photo": "assets/beauty-on-the-beach.webp",
+    "collection": "Beach Collection"
+  },
+  {
+    "slug": "ocean-front",
+    "title": "Ocean Front",
+    "medium": "Mixed media",
+    "size": "45 × 37 in",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "sold",
+    "photo": "assets/ocean-front.webp",
+    "collection": "Beach Collection"
+  },
+  {
+    "slug": "dental_scared",
+    "title": "Dental Scare",
+    "medium": "Original painting on canvas",
+    "size": "18 × 24 in",
+    "year": "",
+    "extra": "",
+    "price": 175,
+    "paypal": "FCB24S6ARS9LU",
+    "type": "shop",
+    "photo": "assets/dental_scared.webp",
+    "collection": "Studio Collection"
+  },
+  {
+    "slug": "flamingo-bird",
+    "title": "Flamingo Bird",
+    "medium": "Mixed media",
+    "size": "11 × 14 in",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "sold",
+    "photo": "assets/flamingo-bird.webp",
+    "collection": "Studio Collection"
   },
   {
     "slug": "the-face-of-progress",
@@ -117,19 +178,8 @@
     "price": 500,
     "paypal": "AJF43S8CUVQ8W",
     "type": "shop",
-    "photo": "assets/the-face-of-progress.webp"
-  },
-  {
-    "slug": "beauty-on-the-beach",
-    "title": "Beauty On The Beach",
-    "medium": "Oceana Beach Collection · Acrylic on canvas",
-    "size": "50 × 33 in",
-    "year": "2026",
-    "extra": "",
-    "price": 400,
-    "paypal": "B98DTZ7HMZLP4",
-    "type": "shop",
-    "photo": "assets/beauty-on-the-beach.webp"
+    "photo": "assets/the-face-of-progress.webp",
+    "collection": "Studio Collection"
   },
   {
     "slug": "at-the-moment-of-impact",
@@ -141,42 +191,7 @@
     "price": 300,
     "paypal": "B7A382AVPZ3LA",
     "type": "shop",
-    "photo": "assets/at-the-moment-of-impact.webp"
-  },
-  {
-    "slug": "floridas-musician-saxophonist",
-    "title": "Florida’s Musician Saxophonist",
-    "medium": "Mixed media",
-    "size": "18 × 24 in",
-    "year": "",
-    "extra": "",
-    "price": null,
-    "paypal": null,
-    "type": "inquiry",
-    "photo": "assets/floridas-musician-saxophonist.webp"
-  },
-  {
-    "slug": "ocean-front",
-    "title": "Ocean Front",
-    "medium": "Mixed media",
-    "size": "45 × 37 in",
-    "year": "",
-    "extra": "",
-    "price": null,
-    "paypal": null,
-    "type": "inquiry",
-    "photo": "assets/ocean-front.webp"
-  },
-  {
-    "slug": "flamingo-bird",
-    "title": "Flamingo Bird",
-    "medium": "Mixed media",
-    "size": "11 × 14 in",
-    "year": "",
-    "extra": "",
-    "price": null,
-    "paypal": null,
-    "type": "inquiry",
-    "photo": "assets/flamingo-bird.webp"
+    "photo": "assets/at-the-moment-of-impact.webp",
+    "collection": "Studio Collection"
   }
 ]
