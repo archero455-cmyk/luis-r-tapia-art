@@ -35,7 +35,7 @@
     'beauty-on-the-beach':['beauty'], 'ocean-front':['ocean front'],
     'flamingo-bird':['flamingo','flamenco'], 'oranges-by-the-window':['oranges','naranjas'],
     'bread-olives-and-rosemary':['bread','pan y aceitunas'], 'apples-and-daisies':['apples','manzanas'],
-    'daisies-before-breakfast':['breakfast','desayuno'], 'at-the-moment-of-impact':['impact','impacto']
+    'daisies-before-breakfast':['breakfast','desayuno'], 'at-the-moment-of-impact':['impact','impacto','boxing','boxer','boxeo','boxeador']
   };
   const matches = q => works.filter(w => [w.title, ...(aliases[w.slug] || [])].some(s =>
     (' '+q+' ').includes(' '+norm(s)+' ')));
