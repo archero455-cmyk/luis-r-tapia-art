@@ -232,5 +232,31 @@
     "type": "shop",
     "photo": "assets/at-the-moment-of-impact.webp",
     "collection": "Studio Collection"
+  },
+  {
+    "slug": "the-runner",
+    "title": "Mi Hermano Sebastian",
+    "medium": "Original painting",
+    "size": "",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "donated",
+    "photo": "assets/the-runner.jpg",
+    "collection": "Sports Collection"
+  },
+  {
+    "slug": "camaro-ss-396",
+    "title": "Camaro SS 396",
+    "medium": "Original painting",
+    "size": "18 × 24 in",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "donated",
+    "photo": "assets/camaro-ss-396.jpg",
+    "collection": "Vehicles Collection"
   }
 ]

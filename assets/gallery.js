@@ -51,3 +51,11 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
 })();
+
+// Resolve both gallery and individual artwork pages from this script's URL.
+if (document.currentScript?.src && !document.getElementById('sofia-script')) {
+  const assistant = document.createElement('script');
+  assistant.id = 'sofia-script';
+  assistant.src = new URL('sofia.js', document.currentScript.src).href;
+  document.head.append(assistant);
+}

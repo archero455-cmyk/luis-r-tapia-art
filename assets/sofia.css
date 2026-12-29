@@ -1,0 +1,78 @@
+/* Gallery guide — self-contained, using the existing typefaces and palette. */
+.sf-launch,#sofia{--pine:#2d483d;--gold:#eed7a5;--border:#dfdfd6;--mist:#f7f7f2;--soft:#58625c;--serif:"Playfair Display",Georgia,serif;--right:max(18px,env(safe-area-inset-right));--bottom:max(18px,env(safe-area-inset-bottom));position:fixed;bottom:var(--bottom);right:var(--right);border:0;line-height:1.45;font:400 1rem/1.45 "DM Sans",Arial,sans-serif}
+.sf-launch[hidden],#sofia [hidden]{display:none!important}
+.sf-launch{z-index:42;border-radius:42px;box-shadow:0 3px 18px #182f2630,0 0 0 1px #fff9;background:var(--pine);color:white;display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 20px;font-size:.94rem;font-weight:600;transition:background .16s}
+.sf-launch:hover,#sofia .sf-primary:hover,#sofia .sf-compose button:hover{background:#193429}
+.sf-launch svg,#sofia svg{width:21px;height:21px;flex:none}
+.sf-launch svg{color:var(--gold)}
+.sf-inline{margin:5px 10px 5px 0}
+body:has(#sofia[open]){overflow:hidden}
+#sofia{inset:auto var(--right) var(--bottom) auto;padding:0;margin:0;background:var(--mist);color:#203129;border-radius:22px;box-shadow:0 22px 70px #10281e33,0 2px 12px #10281e20;width:min(402px,100vw - 36px);max-width:none;height:min(628px,100vh - 36px);height:min(628px,100dvh - 36px);max-height:none;overflow:hidden}
+#sofia[open]{display:flex;flex-direction:column}
+#sofia::backdrop{background:rgba(18,32,25,.16)}
+#sofia *{box-sizing:border-box}
+#sofia button,#sofia input,#sofia textarea,#sofia select{font:inherit;color:inherit;background:none;padding:0;border:0;margin:0}
+#sofia button{cursor:pointer}
+#sofia :disabled{opacity:.55;cursor:wait}
+#sofia :focus-visible,.sf-launch:focus-visible{outline:3px solid #b77329;outline-offset:2px}
+#sofia p,#sofia h2,#sofia h3{margin:0}
+#sofia header{display:flex;align-items:center;padding:15px 13px 15px 19px;background:var(--pine);color:#fff;flex:none;gap:3px}
+#sofia .sf-seal{display:grid;place-items:center;flex:none;width:45px;height:45px;margin-right:8px;border:1px solid #cfbd93;border-radius:50%;font:italic 1.95rem/1 Georgia,serif;color:var(--gold);background:radial-gradient(ellipse at 12% 92%,#a5996b4d,transparent 65%)}
+#sofia header h2{font:500 1.45rem/1.15 var(--serif);letter-spacing:.01em;color:#fff}
+#sofia small{display:block;font-size:.8rem;line-height:1.4;margin-top:3px;color:var(--soft)}
+#sofia header small{color:#e4eae3}
+#sofia header button{display:grid;place-items:center;min-width:35px;min-height:38px;border-radius:24px}
+#sofia header button:hover{background:#fff2}
+#sofia .sf-lang{margin-left:auto;min-height:31px;font-weight:600;font-size:.81rem;border:1px solid #ffffff60}
+#sofia .sf-log{flex:1 1 auto;position:relative;overflow:auto;overscroll-behavior:contain;padding:18px;overflow-wrap:anywhere;scrollbar-width:thin}
+#sofia .sf-strip{display:grid;grid-template-columns:1fr 1.75fr 1fr;height:108px;overflow:hidden;gap:4px;border-radius:12px;margin-bottom:17px;background:#ecebe4}
+#sofia .sf-strip img{display:block;width:100%;height:108px;object-fit:cover}
+#sofia h3{font:500 1.64rem/1.23 var(--serif);letter-spacing:-.025em;margin:14px 0 7px}
+#sofia .sf-welcome p{color:#4d5c54;line-height:1.45}
+#sofia .sf-menu{margin:16px 0 0;border-radius:14px;border:1px solid var(--border);background:white;overflow:hidden}
+#sofia .sf-choice{display:flex;align-items:center;gap:13px;color:var(--pine);width:100%;min-height:48px;padding:10px 14px;font-size:.96rem;text-align:left;font-weight:500}
+#sofia .sf-choice:focus-visible{outline-offset:-3px}
+#sofia .sf-choice svg{width:19px;height:19px;color:#75613e}
+#sofia .sf-choice+.sf-choice{border-top:1px solid #e8e9e2}
+#sofia .sf-choice:hover,#sofia .sf-pill:hover,#sofia .sf-card:hover{background:#eeefe6;border-color:#96a799}
+#sofia .sf-answer,#sofia .sf-mine{max-width:96%;width:fit-content;padding:11px 14px;border-radius:15px 15px 15px 3px;margin:12px 0;background:#fff;border:1px solid var(--border);white-space:pre-line}
+#sofia .sf-mine{background:var(--pine);color:#fff;border-radius:15px 15px 3px 15px;margin-left:auto;border:0}
+#sofia .sf-options{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0}
+#sofia .sf-pill{font-size:.91rem;font-weight:500;color:var(--pine);padding:8px 13px;min-height:40px;border-radius:30px;background:#fff;border:1px solid #b9c5b9}
+#sofia .sf-card{display:flex;align-items:center;gap:13px;width:100%;padding:9px;text-align:left;text-decoration:none;border:1px solid var(--border);background:white;border-radius:13px}
+#sofia .sf-card img{display:block;width:64px;height:68px;object-fit:contain;background:#eeede8;border-radius:6px;flex:none}
+#sofia .sf-card b{display:block;line-height:1.25;font-weight:600}
+#sofia .sf-card small{font-size:.89rem}
+#sofia .sf-compose{display:flex;align-items:center;gap:8px;flex:none;padding:11px 13px 11px 19px;border-top:1px solid var(--border);background:white}
+#sofia .sf-compose input{flex:1;width:0;min-width:0;padding:9px 2px}
+#sofia input::placeholder,#sofia textarea::placeholder{color:#657069}
+#sofia .sf-compose input:focus{outline:none}
+#sofia .sf-compose:focus-within{box-shadow:inset 0 2px #a29d7b}
+#sofia .sf-compose button{border-radius:50%;width:42px;height:42px;display:grid;place-items:center;background:var(--pine);color:white}
+#sofia .sf-contact{padding:14px 15px 10px;margin:14px 0 0;background:#fff;border:1px solid var(--border);border-radius:15px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+#sofia .sf-contact h3{margin:0;font-size:1.45rem}
+#sofia .sf-contact label{font-size:.91rem;font-weight:600}
+#sofia .sf-contact textarea,#sofia .sf-contact select,#sofia .sf-contact input{border:1px solid #bfc5bc;background:white;display:block;width:100%;border-radius:8px;padding:9px;font-size:1rem;font-weight:400;resize:vertical;margin-top:4px}
+#sofia .sf-contact select{appearance:none;padding-right:35px;white-space:nowrap;text-overflow:ellipsis;background:no-repeat right 12px center/13px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%23395347' stroke-width='2'/%3E%3C/svg%3E")}
+#sofia .sf-note{color:#59645b;font-size:.88rem}
+#sofia .sf-primary{background:var(--pine);color:white;padding:12px;border-radius:10px;font-weight:600}
+#sofia .sf-back,#sofia .sf-link{padding:6px;text-align:center;color:var(--pine);font-size:.93rem}
+#sofia .sf-link{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){
+  .sf-launch{right:12px;bottom:max(12px,env(safe-area-inset-bottom));min-height:45px;padding:9px 14px;font-size:.88rem}
+  .sf-launch.sf-compact{padding:10px;min-width:45px}
+  .sf-compact span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  #sofia{width:calc(100vw - 16px);height:calc(100vh - 16px);height:min(660px,100dvh - 16px - env(safe-area-inset-bottom));right:8px;bottom:max(8px,env(safe-area-inset-bottom));border-radius:18px}
+  #sofia header{padding:12px 9px 12px 13px}
+  #sofia .sf-log{padding:14px}
+  #sofia .sf-seal{height:37px;width:37px;margin-right:6px;font-size:1.6rem}
+  #sofia .sf-strip,#sofia .sf-strip img{height:88px}
+  .site-footer .footer-inner{padding-bottom:80px}
+}
+@media(max-height:600px){
+  #sofia .sf-strip{display:none}
+  #sofia header{padding-block:8px}
+  #sofia .sf-compose{padding-block:6px}
+  #sofia .sf-welcome h3{margin-top:0}
+}
+@media(max-width:360px){#sofia .sf-seal{display:none}}
