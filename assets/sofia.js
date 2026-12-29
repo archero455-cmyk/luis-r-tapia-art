@@ -17,8 +17,8 @@
     w.type === 'donated' ? t('Donated','Donada') : t('Ask Luis','Consultar con Luis');
   const size = w => es ? w.size.replace(/ in$/, ' pulg.') : w.size;
   const groups = [
-    ['Musicians','Músicos',/\b(music|musicians?|musica|musicos?|jazz|rock)\b/],
     ['Food & Still Life','Comida y bodegones',/\b(food|fruit|still life|fruta|comida|bodegon|bodegones|flowers|flores)\b/],
+    ['Musicians','Músicos',/\b(music|musicians?|musica|musicos?|jazz|rock)\b/],
     ['Beach','Playa',/\b(beach|sea|coast|seascapes?|playa|mar|costa)\b/],
     ['Studio','Estudio',/\b(studio|estudio)\b/],
     ['Sports','Deportes',/\b(sports?|deportes?|athletics|atletismo)\b/],
