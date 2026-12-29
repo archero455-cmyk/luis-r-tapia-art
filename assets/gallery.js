@@ -4,6 +4,7 @@
     const menu=document.querySelector('.menu-toggle'),mobile=document.querySelector('.mobile-nav');
     if(menu&&mobile){menu.addEventListener('click',()=>{const show=mobile.hidden;mobile.hidden=!show;menu.setAttribute('aria-expanded',String(show));});mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobile.hidden=true;menu.setAttribute('aria-expanded','false');}));}
     const filters=[...document.querySelectorAll('[data-filter]')], cards=[...document.querySelectorAll('.art-card')], search=document.getElementById('art-search');
+    const groups = [...document.querySelectorAll(".series")];
     let selected='all';
     const normalize = value => value.toLowerCase().replace(/['’]/g, "").trim();
     function refresh() {
@@ -17,12 +18,30 @@
         card.hidden = !match || !normalize(card.dataset.search).includes(term);
         if (!card.hidden) count++;
       }
+      for (const group of groups) {
+        const total = group.querySelectorAll(".art-card:not([hidden])").length;
+        group.hidden = total === 0;
+        group.querySelector(".series-count").textContent = total === 1 ? "1 painting" : total + " paintings";
+      }
       document.getElementById("no-results").hidden = count !== 0;
     }
     refresh();
     window.addEventListener("pageshow", refresh);
     filters.forEach(f=>f.addEventListener('click',()=>{selected=f.dataset.filter;filters.forEach(x=>{const active=x===f;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active));});refresh();}));
     search?.addEventListener('input',refresh);
+    // Direct collection links must also work when search or availability has hidden a section.
+    function revealCollection(hash) {
+      const group = groups.find(section => "#" + section.id === hash);
+      if (!group?.hidden) return;
+      search.value = "";
+      filters.find(button => button.dataset.filter === "all").click();
+      group.scrollIntoView();
+    }
+    document.querySelectorAll(".series-nav a").forEach(link => {
+      link.addEventListener("click", () => revealCollection(link.hash));
+    });
+    window.addEventListener("hashchange", () => revealCollection(location.hash));
+    revealCollection(location.hash);
     // PayPal identifiers are the original, painting-specific IDs previously supplied by the artist.
     if(window.cartPaypal){
       try{window.cartPaypal.Cart({id:'pp-view-cart'});}catch(e){console.warn('PayPal cart initialization:',e);}

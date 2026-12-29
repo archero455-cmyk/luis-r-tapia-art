@@ -1,0 +1,55 @@
+/* Collection links use the same olive and brass as the artist's signature. */
+.collection-link{display:inline-block;color:var(--olive);text-transform:uppercase;border-bottom:1px solid #b6ad99;padding-bottom:3px}
+.collection-link:hover,.series-nav a:hover,.series-title a:hover{color:#83582e;border-color:currentColor}
+.series-nav,.series-title{display:flex;align-items:center}
+.series-nav{flex-wrap:wrap;gap:6px clamp(14px,2.2vw,32px);color:var(--olive);font-size:.94rem}
+.series-nav a{padding:8px 0 5px;border-bottom:1px solid #b6ad99}
+.series-list{display:grid;gap:clamp(38px,5vw,78px)}
+.series{min-width:0;scroll-margin-top:20px}
+.series:focus{outline:none}
+.series-title{gap:16px;margin:0 0 18px}
+.series-title h2{font-size:clamp(25px,2.4vw,35px);line-height:1.18;letter-spacing:-.025em;margin:0}
+.series-title:after{content:"";height:1px;flex:1;background:var(--line)}
+.series-count,.series-title a{color:#5d625a;font-size:.82rem;white-space:nowrap}
+.series-count{order:1}
+.series-title a{order:2;color:var(--olive);padding:5px 0;border-bottom:1px solid transparent}
+.series:first-child .series-title a{display:none}
+.series-works{display:flex;gap:clamp(16px,1.8vw,28px)}
+.series-works .art-card{flex:9 1 0;max-width:32%}
+.series-works .landscape{flex-grow:16;max-width:49%}
+.series-works .art-card img{aspect-ratio:3/4}
+.series-works .landscape img{aspect-ratio:4/3}
+.series-works .work-link h3{font-size:clamp(19px,1.63vw,25px)}
+@media(max-width:1050px){
+  .gallery-first .section-heading{display:block}
+  .series-nav{margin-top:10px}
+  .series-works{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));row-gap:28px}
+  .series-works .art-card{max-width:none;grid-column:span 2}
+  .series-works .art-card.landscape{grid-column:span 3}
+  @media(min-width:701px){
+    .series-works:has(> :nth-child(4 of :not([hidden]))):not(:has(> :nth-child(5 of :not([hidden])))) .art-card{grid-column:span 3}
+  }
+  #studio .portrait img{max-height:420px}
+  .series-works .art-card:only-child{grid-column:1/-1}
+}
+@media(max-width:700px){
+  .series-nav{font-size:clamp(.8rem,3.6vw,.95rem);justify-content:space-between;gap:4px 10px;margin-top:6px}
+  .series-title{gap:10px;margin-bottom:14px;flex-wrap:wrap}
+  .series-title h2{font-size:clamp(21px,5.9vw,28px)}
+  .series-title a,.series-count{font-size:.75rem}
+  .series:not(:first-child) .series-count{display:none}
+  .series-works{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+  .gallery-first .series-works .art-card.portrait{grid-column:span 1}
+  .gallery-first .series-works .art-card.landscape{grid-column:1/-1}
+  .series-works .work-link h3{font-size:clamp(17px,4.7vw,22px)}
+  .series-works .work-action{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sold-label{display:inline-flex;align-items:center;gap:.55em;color:#903c2d;font-weight:700;letter-spacing:.12em;font-size:.82rem}
+.sold-label:before{content:"";width:.64em;height:.64em;border-radius:50%;background:#aa4330}
+.sold-detail{font-size:1rem;margin-bottom:0}
+@media(min-width:701px) and (max-width:1050px){
+  .series-works:has(> :nth-child(3 of :not([hidden])):last-child) .art-card.landscape{grid-column:span 2}
+}
+
+.series-works .dimensions{white-space:nowrap}
