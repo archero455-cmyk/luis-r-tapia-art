@@ -29,10 +29,10 @@
     window.addEventListener("pageshow", refresh);
     filters.forEach(f=>f.addEventListener('click',()=>{selected=f.dataset.filter;filters.forEach(x=>{const active=x===f;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active));});refresh();}));
     search?.addEventListener('input',refresh);
-    // Direct collection links must also work when search or availability has hidden a section.
+    // Collection links show the full collection even if a filter hid only some works.
     function revealCollection(hash) {
       const group = groups.find(section => "#" + section.id === hash);
-      if (!group?.hidden) return;
+      if (!group?.querySelector(".art-card[hidden]")) return;
       search.value = "";
       filters.find(button => button.dataset.filter === "all").click();
       group.scrollIntoView();
