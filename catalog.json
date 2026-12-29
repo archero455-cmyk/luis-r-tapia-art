@@ -65,6 +65,19 @@
     "collection": "Musicians Collection"
   },
   {
+    "slug": "the-bassist",
+    "title": "The Bassist",
+    "medium": "Original painting",
+    "size": "",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "donated",
+    "photo": "assets/the-bassist.jpg",
+    "collection": "Musicians Collection"
+  },
+  {
     "slug": "in-crust-we-trust",
     "title": "A Taste for Pizza",
     "medium": "Original painting",
@@ -144,7 +157,7 @@
   },
   {
     "slug": "woman-on-a-black-horse",
-    "title": "Woman on a Black Horse",
+    "title": "Princes of The Sea",
     "medium": "Acrylic on canvas",
     "size": "11 × 14 in",
     "year": "",
