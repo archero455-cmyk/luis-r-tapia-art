@@ -30,6 +30,7 @@
     'in-crust-we-trust':['pizza'], 'dental_scared':['dental','dentist','dentista'],
     'woman-on-a-black-horse':['caballo','horse','princess of the sea'],
     'the-guitarist':['guitarrista','guitarist'], 'the-bassist':['bassist','contrabajista','bajista'],
+    'the-cyclists':['cyclist','cyclists','cycling','bicycle','bicycles','ciclismo','ciclista','ciclistas','bicicleta','bicicletas'],
     'the-runner':['runner','running','marathon','corredor','maraton','maratonista','carrera'],
     'camaro-ss-396':['camaro','chevrolet'], 'the-heartbeat-of-merengue':['merengue'],
     'beauty-on-the-beach':['beauty'], 'ocean-front':['ocean front'],

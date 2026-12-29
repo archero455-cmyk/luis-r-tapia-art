@@ -247,6 +247,19 @@
     "collection": "Sports Collection"
   },
   {
+    "slug": "the-cyclists",
+    "title": "The Cyclists",
+    "medium": "Original painting",
+    "size": "",
+    "year": "",
+    "extra": "",
+    "price": null,
+    "paypal": null,
+    "type": "donated",
+    "photo": "assets/the-cyclists.jpg",
+    "collection": "Sports Collection"
+  },
+  {
     "slug": "camaro-ss-396",
     "title": "Camaro SS 396",
     "medium": "Original painting",

@@ -79,10 +79,11 @@
   #beach .series-works:has(> :nth-child(3 of :not([hidden]))) .art-card{grid-column:auto}
 }
 @media(max-width:700px){
-  /* Keep the two sports paintings together when both match the filter. */
+  /* Pair sports paintings on phones and let an unpaired last work fill its row. */
   #sports .series-works:has(.art-card:not([hidden]) ~ .art-card:not([hidden])) .art-card{
     grid-column:span 1
   }
+  #sports .series-works .art-card:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])){grid-column:1/-1}
   #sports .art-card h3{font-size:clamp(17px,4.7vw,22px)}
   #sports .art-card .work-action{flex-direction:column;align-items:flex-start;gap:5px}
   .gallery-first #beach .series-works .art-card[data-category="donated"]{grid-column:1/-1}
