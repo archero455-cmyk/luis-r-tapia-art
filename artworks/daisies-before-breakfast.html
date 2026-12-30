@@ -9,17 +9,47 @@
 <link rel="stylesheet" href="../assets/gallery.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VisualArtwork","image":"https://archero455-cmyk.github.io/luis-r-tapia-art/assets/daisies-before-breakfast.webp","name":"Daisies Before Breakfast","creator":{"@type":"Person","name":"Luis R. Tapia"},"artMedium":"Acrylic on canvas","size":"16 × 20 in","url":"https://archero455-cmyk.github.io/luis-r-tapia-art/artworks/daisies-before-breakfast.html","offers":{"@type":"Offer","priceCurrency":"USD","price":300,"url":"https://archero455-cmyk.github.io/luis-r-tapia-art/artworks/daisies-before-breakfast.html"},"isPartOf":{"@type":"CollectionPage","name":"Food & Still Life Collection","url":"https://archero455-cmyk.github.io/luis-r-tapia-art/#food"}}</script>
 <link rel="stylesheet" href="../assets/collections.css?v=1">
+<link rel="stylesheet" href="../assets/art-viewer.css?v=4">
+<style>
+/* Exclude the wall around the canvas only in the room previews. */
+.av-scene .av-mounted { object-view-box: inset(1.8% 0 0 0); }
+@supports not (object-view-box: inset(1%)) {
+  .av-scene .av-mounted { object-fit: cover; object-position: bottom; }
+}
+</style>
 </head><body><header class="site-header" id="top"><div class="shell header-inner">
 <a class="brand" href="../index.html" aria-label="Luis R. Tapia home"><span class="brand-main">Luis R. Tapia</span><span class="brand-sub">FINE ART</span></a>
 <nav class="desktop-nav" aria-label="Main navigation"><a href="../index.html#gallery">Artwork</a><a href="../index.html#about">Artist</a><a href="../index.html#contact">Contact</a></nav>
 <div class="header-actions"><paypal-cart-button data-id="pp-view-cart"></paypal-cart-button><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">☰</button></div></div>
 <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation" hidden><a href="../index.html#gallery">Artwork</a><a href="../index.html#about">Artist</a><a href="../index.html#contact">Contact</a></nav></header>
 <main class="product-page shell"><div class="breadcrumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../index.html#gallery">Artwork</a> <span>/</span> Daisies Before Breakfast</div>
-<div class="product-layout"><div class="product-photo">
-  <a href="../assets/daisies-before-breakfast.webp" aria-label="Open full image of Daisies Before Breakfast">
-    <img src="../assets/daisies-before-breakfast.webp" alt="White daisies in a pitcher beside fresh bread, a golden teapot and a steaming blue-and-white cup by the window" width="1350" height="1800" fetchpriority="high">
-  </a>
-</div>
+<div class="product-layout with-viewer">
+<section class="art-viewer" data-width="16" data-height="20" aria-label="Painting photos" aria-roledescription="carousel">
+  <div class="av-thumbs" role="group" aria-label="Choose a view" hidden>
+    <button type="button" data-label="Original painting" aria-pressed="true"><img src="../assets/daisies-before-breakfast.webp" alt="Original painting" width="96" height="72"></button>
+    <button type="button" data-label="Breakfast nook" data-reference="40 in table" data-span="800" data-inches="40" data-center="49.7,33.5">
+      <img src="../assets/rooms/sunny-breakfast-nook.jpg" alt="Simulated breakfast nook with the painting above a round oak table on a pale yellow wall" width="96" height="72">
+    </button>
+    <button type="button" data-label="Tea room" data-reference="66 in sideboard" data-span="1240" data-inches="66" data-center="50,36">
+      <img src="../assets/rooms/teal-tea-room.jpg" alt="Simulated tea room with the painting between brass sconces above a walnut sideboard" width="96" height="72">
+    </button>
+  </div>
+  <div class="product-photo">
+    <a class="av-stage" href="../assets/daisies-before-breakfast.webp" aria-label="Enlarge original painting">
+      <img src="../assets/daisies-before-breakfast.webp" alt="White daisies in a pitcher beside fresh bread, a golden teapot and a steaming blue-and-white cup by the window" width="1350" height="1800" fetchpriority="high">
+      <span class="av-lens" aria-hidden="true"></span>
+      <span class="av-magnify" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span>
+      <span class="av-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
+    </a>
+    <div class="av-bar" hidden>
+      <div class="av-status" role="status" aria-atomic="true"></div>
+      <div class="av-arrows">
+        <button type="button" data-step="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></button>
+        <button type="button" data-step="1" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
 <div class="product-info"><p class="eyebrow"><a class="collection-link" href="../index.html#food">Food &amp; Still Life Collection</a></p><h1>Daisies Before Breakfast</h1><div class="details-line"></div><p class="product-descriptor">Acrylic on canvas</p>
 <dl class="product-specs"><div><dt>Dimensions</dt><dd>16 × 20 in</dd></div><div><dt>Artist</dt><dd>Luis R. Tapia</dd></div></dl>
 <div class="product-purchase"><p class="product-price">$300.00 USD</p><paypal-add-to-cart-button data-id="BUNSRWFHAG2L6"></paypal-add-to-cart-button>
@@ -28,5 +58,6 @@
 <div class="product-bottom"><a href="../index.html#gallery" class="button button-outline">← Back to all artwork</a></div></main>
 <footer class="site-footer"><div class="shell footer-inner"><div><span class="footer-title">Luis R. Tapia</span><p>Original paintings · Lake Worth Beach, Florida</p></div><div class="footer-right"><a href="../index.html#gallery">Collection</a><a href="../index.html#about">Artist</a><span>© <span data-year>2026</span> Luis R. Tapia</span></div></div></footer>
 <script defer src="https://www.paypalobjects.com/ncp/cart/cart.js" data-merchant-id="7C7FBWG39APX6"></script>
+<script src="../assets/art-viewer.js?v=4"></script>
 <script src="../assets/gallery.js"></script>
 </body></html>
