@@ -13,8 +13,8 @@
 .av-lens{display:none;overflow:hidden;position:absolute;pointer-events:none;width:min(36%,178px);aspect-ratio:1;border-radius:50%;border:2px solid white;box-shadow:0 2px 15px #0006;background-repeat:no-repeat;background-color:var(--light);background-origin:border-box}
 .av-lens.active{display:block}
 .av-lens.active+.av-magnify{opacity:0}
-.av-magnify,.art-viewer button,.av-dialog button{display:grid;place-items:center;width:42px;height:42px;padding:0;color:var(--ink);border:1px solid #cbcfc7;background:transparent;border-radius:50%}
-.av-magnify{position:absolute;bottom:12px;right:12px;pointer-events:none;background:#fffefbf2;border:none;box-shadow:0 1px 7px #0003}
+.av-magnify,.av-expand,.art-viewer button,.av-dialog button{display:grid;place-items:center;width:42px;height:42px;padding:0;color:var(--ink);border:1px solid #cbcfc7;background:transparent;border-radius:50%}
+.av-magnify,.av-expand{position:absolute;bottom:12px;right:12px;pointer-events:none;background:#fffefbf2;border:none;box-shadow:0 1px 7px #0003}
 .art-viewer svg,.av-dialog svg{height:21px;width:21px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
 .av-bar:not([hidden]),.av-status,.av-arrows,.av-tools,.av-top{display:flex;align-items:center;gap:10px}
 .av-bar{justify-content:space-between;padding-top:14px}
@@ -48,7 +48,12 @@ html:has(.av-dialog[open]){overflow:hidden}
 .av-dialog .av-status small{color:#cdcfc8}
 .av-zoom button{font-size:23px;line-height:1}
 @media(max-width:400px){.av-status{flex-wrap:wrap;gap:4px}.av-number{border:0}.av-status small{font-size:11px}}
-.av-zoom{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.art-viewer button.av-stage{display:block;width:100%;height:auto;border:0;border-radius:0;background:none;color:inherit;cursor:zoom-in}
+.av-stage:not(.room) .av-expand,.av-stage.room .av-magnify,.av-stage.room .av-lens{display:none}
+.art-viewer button.av-stage.room{cursor:pointer}
+.av-canvas.room{cursor:default}
+.av-zoom[hidden]+.av-arrows{margin-left:auto;grid-column:2}
+.av-zoom:not([hidden]){display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
 .av-zoom span{min-width:4ch;text-align:center}
 @media(min-width:801px){
   .art-viewer{position:sticky;top:18px}

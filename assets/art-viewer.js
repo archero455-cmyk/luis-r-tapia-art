@@ -3,7 +3,13 @@
   const root = document.querySelector('.art-viewer');
   if (!root || !window.HTMLDialogElement) return;
   const find = selector => root.querySelector(selector);
-  const stage = find('.av-stage');
+  const fallback = find('.av-stage');
+  const stage = document.createElement('button');
+  stage.type = 'button';
+  stage.className = 'av-stage';
+  stage.setAttribute('aria-haspopup','dialog');
+  stage.append(...fallback.children);
+  fallback.replaceWith(stage);
   const lens = find('.av-lens');
   const original = stage.querySelector('img');
   const thumbs = [...find('.av-thumbs').children];
@@ -46,7 +52,8 @@
   const canvas = modal.querySelector('.av-canvas');
   const tools = modal.querySelector('.av-tools');
   const [minus, plus] = tools.querySelectorAll('button');
-  const level = tools.querySelector('.av-zoom span');
+  const zoomTools = tools.querySelector('.av-zoom');
+  const level = zoomTools.querySelector('span');
   modal.querySelector('.av-top span').textContent = document.querySelector('h1').textContent;
   modal.querySelector('.av-top button').onclick = () => modal.close();
   tools.append(find('.av-arrows').cloneNode(true));
@@ -70,7 +77,7 @@
     plus.disabled = zoom >= 4;
   }
   function magnify(value, x = 0, y = 0) {
-    const next = Math.max(1, Math.min(4, value));
+    const next = index === 0 ? Math.max(1, Math.min(4, value)) : 1;
     panX = x + (panX - x) * next / zoom;
     panY = y + (panY - y) * next / zoom;
     zoom = next;
@@ -85,9 +92,15 @@
     const {scene, label, reference} = slides[index];
     stage.querySelector(':scope > .av-scene')?.remove();
     stage.prepend(scene);
-    stage.setAttribute('aria-label','Enlarge ' + label.toLowerCase());
+    const isOriginal = index === 0;
+    stage.classList.toggle('room', !isOriginal);
+    stage.setAttribute('aria-label', isOriginal ? 'Enlarge original painting' : 'View full scene: ' + label);
+    canvas.classList.toggle('room', !isOriginal);
+    canvas.setAttribute('aria-label', isOriginal ? 'Click to zoom. Drag or use the arrow keys to pan.' : label + ' simulation');
+    zoomTools.hidden = !isOriginal;
     lens.classList.remove('active');
-    lens.replaceChildren(scene.cloneNode(true));
+    lens.replaceChildren();
+    if (isOriginal) lens.append(scene.cloneNode(true));
     thumbs.forEach((button,i) => button.setAttribute('aria-pressed', String(i === index)));
     for (const status of [find('.av-status'),tools.querySelector('.av-status')]) {
       const number = document.createElement('span');
@@ -112,7 +125,7 @@
     parent.addEventListener('keydown', e => {
       if (e.ctrlKey || e.altKey || e.metaKey) return;
       const {key} = e;
-      if (modal.open && ['+','=','-','0'].includes(key)) magnify(key === '0' ? 1 : zoom + (key === '-' ? -.5 : .5));
+      if (modal.open && index === 0 && ['+','=','-','0'].includes(key)) magnify(key === '0' ? 1 : zoom + (key === '-' ? -.5 : .5));
       else if (modal.open && e.target === canvas && zoom > 1 && key.startsWith('Arrow')) {
         panX += key === 'ArrowRight' ? -60 : key === 'ArrowLeft' ? 60 : 0;
         panY += key === 'ArrowDown' ? -60 : key === 'ArrowUp' ? 60 : 0;
@@ -127,7 +140,7 @@
 
   // A glass follows the pointer, with its center clamped at the edges.
   stage.onpointermove = e => {
-    if (e.pointerType !== 'mouse' || e.buttons || modal.open) return;
+    if (index !== 0 || e.pointerType !== 'mouse' || e.buttons || modal.open) return;
     const rect = stage.getBoundingClientRect();
     const x = e.clientX - rect.left, y = e.clientY - rect.top;
     lens.classList.add('active');
@@ -144,8 +157,6 @@
   stage.onpointerleave = () => lens.classList.remove('active');
   let swiped = false;
   stage.onclick = e => {
-    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    e.preventDefault();
     if (swiped && e.detail) return;
     modal.showModal();
     show(index);
@@ -172,7 +183,7 @@
       start = null;
       swiped = Math.hypot(dx,dy) > 8;
       if ((surface === stage || zoom === 1) && Math.abs(dx) > Math.max(36, Math.abs(dy)*1.4)) show(index + (dx < 0 ? 1 : -1));
-      else if (surface === canvas && !swiped) {
+      else if (surface === canvas && index === 0 && !swiped) {
         const rect = surface.getBoundingClientRect();
         magnify(zoom > 1 ? 1 : 2, e.clientX-rect.left-rect.width/2, e.clientY-rect.top-rect.height/2);
       }
