@@ -32,6 +32,7 @@
     'the-guitarist':['guitarrista','guitarist'], 'the-bassist':['bassist','contrabajista','bajista'],
     'the-cyclists':['cyclist','cyclists','cycling','bicycle','bicycles','ciclismo','ciclista','ciclistas','bicicleta','bicicletas'],
     'the-runner':['runner','running','marathon','corredor','maraton','maratonista','carrera'],
+    'lamborghini-aventador':['lamborghini','aventador','lambo'],
     'camaro-ss-396':['camaro','chevrolet'], 'the-heartbeat-of-merengue':['merengue'],
     'beauty-on-the-beach':['beauty'], 'ocean-front':['ocean front'],
     'flamingo-bird':['flamingo','flamenco'], 'oranges-by-the-window':['oranges','naranjas'],
@@ -219,7 +220,9 @@
   function details(w){
     current=w;pending=null;
     const medium=es?({'Original painting':'Pintura original','Original painting on canvas':'Pintura original sobre lienzo','Acrylic on canvas':'Acrílico sobre lienzo','Mixed media':'Técnica mixta','Original mixed media painting':'Pintura original en técnica mixta'}[w.medium]||w.medium):w.medium;
-    say([medium,w.year,loose(w)?t('Unstretched and unframed','Lienzo sin bastidor ni marco'):w.extra].filter(Boolean).join(' · ')+'.'+
+    const extra=loose(w)?t('Unstretched and unframed','Lienzo sin bastidor ni marco'):
+      w.extra==='Signed by the artist · High-gloss finish'?t(w.extra,'Firmada por el artista · Acabado de alto brillo'):w.extra;
+    say([medium,w.year,extra].filter(Boolean).join(' · ')+'.'+
       (!w.size?t(' The dimensions aren’t listed.',' Las medidas no están publicadas.'):'')+
       (!available(w)?t(' This original is not for sale.',' Este original no está a la venta.'):''));
     log.append(card(w));

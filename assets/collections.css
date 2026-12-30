@@ -79,13 +79,13 @@
   #beach .series-works:has(> :nth-child(3 of :not([hidden]))) .art-card{grid-column:auto}
 }
 @media(max-width:700px){
-  /* Pair sports paintings on phones and let an unpaired last work fill its row. */
-  #sports .series-works:has(.art-card:not([hidden]) ~ .art-card:not([hidden])) .art-card{
+  /* Pair landscape paintings on phones and let an unpaired last work fill its row. */
+  :is(#sports,#vehicles) .series-works:has(.art-card:not([hidden]) ~ .art-card:not([hidden])) .art-card{
     grid-column:span 1
   }
-  #sports .series-works .art-card:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])){grid-column:1/-1}
-  #sports .art-card h3{font-size:clamp(17px,4.7vw,22px)}
-  #sports .art-card .work-action{flex-direction:column;align-items:flex-start;gap:5px}
+  :is(#sports,#vehicles) .series-works .art-card:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])){grid-column:1/-1}
+  :is(#sports,#vehicles) .art-card h3{font-size:clamp(17px,4.7vw,22px)}
+  :is(#sports,#vehicles) .art-card .work-action{flex-direction:column;align-items:flex-start;gap:5px}
   .gallery-first #beach .series-works .art-card[data-category="donated"]{grid-column:1/-1}
   .gallery-first #beach .art-card[data-category="donated"] .work-action{flex-direction:row;align-items:center}
   .gallery-first #beach .art-card[data-category="donated"] h3{font-size:1.4rem}

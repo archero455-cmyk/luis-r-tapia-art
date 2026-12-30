@@ -260,6 +260,19 @@
     "collection": "Sports Collection"
   },
   {
+    "slug": "lamborghini-aventador",
+    "title": "Lamborghini Aventador",
+    "medium": "Acrylic on canvas",
+    "size": "20 × 24 in",
+    "year": "",
+    "extra": "Signed by the artist · High-gloss finish",
+    "price": 300,
+    "paypal": "744CXC44B2BYY",
+    "type": "shop",
+    "photo": "assets/lamborghini-aventador.jpg",
+    "collection": "Vehicles Collection"
+  },
+  {
     "slug": "camaro-ss-396",
     "title": "Camaro SS 396",
     "medium": "Original painting",
