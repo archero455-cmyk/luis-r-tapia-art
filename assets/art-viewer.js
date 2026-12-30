@@ -12,6 +12,8 @@
   fallback.replaceWith(stage);
   const lens = find('.av-lens');
   const original = stage.querySelector('img');
+  const originalRatio = Number(original.getAttribute('width')) / Number(original.getAttribute('height'));
+  root.classList.toggle('av-portrait', originalRatio < 1);
   const thumbs = [...find('.av-thumbs').children];
   const {width, height} = root.dataset;
   const dimensions = width + '″ W × ' + height + '″ H';
@@ -38,7 +40,10 @@
     button.append(scene);
     button.title = label;
     const main = scene.cloneNode(true);
-    if (!i) main.replaceChildren(original);
+    if (!i) {
+      main.replaceChildren(original);
+      main.style.aspectRatio = String(originalRatio);
+    }
     return {scene: main, label, reference};
   });
 
@@ -64,11 +69,12 @@
   function render() {
     if (!modal.open) return;
     const w = canvas.clientWidth, h = canvas.clientHeight;
-    const fit = Math.min(w, h * 4 / 3);
+    const ratio = index === 0 ? originalRatio : 4 / 3;
+    const fit = Math.min(w, h * ratio);
     panX = clamp(panX, Math.max(0, (fit * zoom - w) / 2));
-    panY = clamp(panY, Math.max(0, (fit * .75 * zoom - h) / 2));
+    panY = clamp(panY, Math.max(0, (fit / ratio * zoom - h) / 2));
     Object.assign(canvas.firstElementChild.style, {
-      width: fit + 'px', height: fit * .75 + 'px',
+      width: fit + 'px', height: fit / ratio + 'px',
       transform: 'translate(' + panX + 'px,' + panY + 'px) scale(' + zoom + ')'
     });
     canvas.classList.toggle('zoomed', zoom > 1);

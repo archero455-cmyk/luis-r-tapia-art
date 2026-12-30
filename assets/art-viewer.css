@@ -75,3 +75,11 @@ html:has(.av-dialog[open]){overflow:hidden}
   .av-number{padding-right:8px}
   .av-arrows{gap:6px}
 }
+
+/* Center portrait originals while keeping the controls in reach on small screens. */
+.art-viewer.av-portrait .av-stage:not(.room){max-width:48svh;margin-inline:auto}
+.art-viewer.av-portrait .av-thumbs button:first-child .av-scene{aspect-ratio:3/4}
+@media(max-width:1000px){
+  .av-portrait .av-thumbs:not([hidden]){align-items:center}
+  .art-viewer.av-portrait .av-thumbs button:first-child{width:min(13%,52px)}
+}

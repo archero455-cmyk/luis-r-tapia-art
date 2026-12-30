@@ -1,8 +1,21 @@
 [
   {
+    "slug": "apple-pie-by-the-window",
+    "title": "Apple Pie by the Window",
+    "medium": "Acrylic on canvas",
+    "size": "16 × 20 in",
+    "year": "",
+    "extra": "",
+    "price": 180,
+    "paypal": "FNJ2EGD6WDMKA",
+    "type": "shop",
+    "photo": "assets/apple-pie-by-the-window.jpg",
+    "collection": "Food & Still Life Collection"
+  },
+  {
     "slug": "in-crust-we-trust",
     "title": "A Taste for Pizza",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "24 × 30 in",
     "year": "",
     "extra": "",
@@ -15,7 +28,7 @@
   {
     "slug": "oranges-by-the-window",
     "title": "Oranges by the Window",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "24 × 18 in",
     "year": "",
     "extra": "",
@@ -28,7 +41,7 @@
   {
     "slug": "bread-olives-and-rosemary",
     "title": "Bread, Olives and Rosemary",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "16 × 20 in",
     "year": "",
     "extra": "",
@@ -41,7 +54,7 @@
   {
     "slug": "daisies-before-breakfast",
     "title": "Daisies Before Breakfast",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "16 × 20 in",
     "year": "",
     "extra": "",
@@ -54,7 +67,7 @@
   {
     "slug": "apples-and-daisies",
     "title": "Apples and Daisies",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "37 × 50 in",
     "year": "",
     "extra": "",
@@ -67,7 +80,7 @@
   {
     "slug": "the-heartbeat-of-merengue",
     "title": "The Heartbeat of Merengue",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "20 × 16 in",
     "year": "",
     "extra": "",
@@ -80,7 +93,7 @@
   {
     "slug": "the-legendary-voodoo-child",
     "title": "The Legendary Voodoo Child",
-    "medium": "Original painting on canvas",
+    "medium": "Acrylic on canvas",
     "size": "35 × 42 in",
     "year": "",
     "extra": "Unstretched and unframed",
@@ -93,7 +106,7 @@
   {
     "slug": "the-guitarist",
     "title": "The Guitarist",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "16 × 20 in",
     "year": "",
     "extra": "",
@@ -106,7 +119,7 @@
   {
     "slug": "saxophone-player",
     "title": "Saxophone Player",
-    "medium": "Original mixed media painting",
+    "medium": "Acrylic on canvas (mixed media)",
     "size": "18 × 24 in",
     "year": "",
     "extra": "",
@@ -119,7 +132,7 @@
   {
     "slug": "floridas-musician-saxophonist",
     "title": "Florida’s Musician Saxophonist",
-    "medium": "Mixed media",
+    "medium": "Acrylic on canvas (mixed media)",
     "size": "18 × 24 in",
     "year": "",
     "extra": "",
@@ -132,7 +145,7 @@
   {
     "slug": "the-bassist",
     "title": "The Bassist",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "",
     "year": "",
     "extra": "",
@@ -158,7 +171,7 @@
   {
     "slug": "ocean-front",
     "title": "Ocean Front",
-    "medium": "Mixed media",
+    "medium": "Acrylic on canvas (mixed media)",
     "size": "45 × 37 in",
     "year": "",
     "extra": "",
@@ -184,7 +197,7 @@
   {
     "slug": "dental_scared",
     "title": "Dental Scare",
-    "medium": "Original painting on canvas",
+    "medium": "Acrylic on canvas",
     "size": "18 × 24 in",
     "year": "",
     "extra": "",
@@ -197,7 +210,7 @@
   {
     "slug": "flamingo-bird",
     "title": "Flamingo Bird",
-    "medium": "Mixed media",
+    "medium": "Acrylic on canvas (mixed media)",
     "size": "11 × 14 in",
     "year": "",
     "extra": "",
@@ -210,7 +223,7 @@
   {
     "slug": "the-face-of-progress",
     "title": "The Face Of Progress",
-    "medium": "Original painting on canvas",
+    "medium": "Acrylic on canvas",
     "size": "47 × 31 in",
     "year": "",
     "extra": "Unstretched and unframed",
@@ -223,7 +236,7 @@
   {
     "slug": "at-the-moment-of-impact",
     "title": "At the Moment of Impact",
-    "medium": "Original mixed media painting",
+    "medium": "Acrylic on canvas (mixed media)",
     "size": "20 × 24 in",
     "year": "",
     "extra": "",
@@ -236,7 +249,7 @@
   {
     "slug": "the-runner",
     "title": "Mi Hermano Sebastian",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "",
     "year": "",
     "extra": "",
@@ -249,7 +262,7 @@
   {
     "slug": "the-cyclists",
     "title": "The Cyclists",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "",
     "year": "",
     "extra": "",
@@ -275,7 +288,7 @@
   {
     "slug": "camaro-ss-396",
     "title": "Camaro SS 396",
-    "medium": "Original painting",
+    "medium": "Acrylic on canvas",
     "size": "18 × 24 in",
     "year": "",
     "extra": "",

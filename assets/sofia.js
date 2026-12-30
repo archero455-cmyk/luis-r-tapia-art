@@ -25,6 +25,7 @@
     ['Vehicles','Vehículos',/\b(vehicles?|cars?|vehiculos?|autos?|coches?|carros?)\b/]
   ];
   const aliases = {
+    'apple-pie-by-the-window':['apple pie','pastel de manzana','tarta de manzana'],
     'the-legendary-voodoo-child':['hendrix','jimi','voodoo child'],
     'the-face-of-progress':['face of progress','cara del progreso'],
     'in-crust-we-trust':['pizza'], 'dental_scared':['dental','dentist','dentista'],
@@ -219,7 +220,7 @@
   const loose=w=>w?.extra==='Unstretched and unframed';
   function details(w){
     current=w;pending=null;
-    const medium=es?({'Original painting':'Pintura original','Original painting on canvas':'Pintura original sobre lienzo','Acrylic on canvas':'Acrílico sobre lienzo','Mixed media':'Técnica mixta','Original mixed media painting':'Pintura original en técnica mixta'}[w.medium]||w.medium):w.medium;
+    const medium=es?({'Original painting':'Pintura original','Original painting on canvas':'Pintura original sobre lienzo','Acrylic on canvas':'Acrílico sobre lienzo','Acrylic on canvas (mixed media)':'Acrílico sobre lienzo (técnica mixta)','Mixed media':'Técnica mixta','Original mixed media painting':'Pintura original en técnica mixta'}[w.medium]||w.medium):w.medium;
     const extra=loose(w)?t('Unstretched and unframed','Lienzo sin bastidor ni marco'):
       w.extra==='Signed by the artist · High-gloss finish'?t(w.extra,'Firmada por el artista · Acabado de alto brillo'):w.extra;
     say([medium,w.year,extra].filter(Boolean).join(' · ')+'.'+
