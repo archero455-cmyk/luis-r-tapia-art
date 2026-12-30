@@ -37,7 +37,8 @@ html:has(.av-dialog[open]){overflow:hidden}
 .av-canvas.zoomed:active{cursor:grabbing}
 .av-scene{display:block;position:relative;pointer-events:none;aspect-ratio:4/3}
 .av-scene>img{display:block;width:100%;height:100%;max-height:none;object-fit:contain}
-.av-scene .av-mounted{position:absolute;transform:translate(-50%,-50%);background:#242422;box-shadow:1px 2px 5px #17130d66,3px 6px 12px #17130d33}
+/* Only the room previews use the physical canvas proportions. */
+.av-scene .av-mounted{position:absolute;transform:translate(-50%,-50%);object-fit:fill;box-shadow:1px 2px 5px #17130d66,3px 6px 12px #17130d33}
 .av-canvas .av-scene{position:absolute;inset:0;margin:auto}
 .av-lens .av-scene{position:absolute}
 .art-viewer:not(.ready){display:block}
