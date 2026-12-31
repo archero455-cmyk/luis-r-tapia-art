@@ -25,6 +25,7 @@
     ['Vehicles','Vehículos',/\b(vehicles?|cars?|vehiculos?|autos?|coches?|carros?)\b/]
   ];
   const aliases = {
+    'berry-cheesecake':['cheesecake','berry cheesecake','pastel de queso','tarta de queso','frutos rojos'],
     'apple-pie-by-the-window':['apple pie','pastel de manzana','tarta de manzana'],
     'the-legendary-voodoo-child':['hendrix','jimi','voodoo child'],
     'the-face-of-progress':['face of progress','cara del progreso'],
