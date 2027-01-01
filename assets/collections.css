@@ -99,3 +99,15 @@
   #food .series-works .landscape:nth-child(even of :not([hidden])) .work-action{flex-direction:column;align-items:flex-start}
   #food .series-works .landscape:nth-child(even of :not([hidden])) h3{font-size:clamp(17px,4.7vw,22px)}
 }
+
+@media (min-width: 701px) and (max-width: 1480px) {
+  #food .series-works:has(> :nth-child(8 of :not([hidden]))) {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    row-gap:32px
+  }
+  #food .series-works:has(> :nth-child(8 of :not([hidden]))) > .art-card {
+    grid-column:auto;
+    max-width:none
+  }
+}

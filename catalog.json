@@ -1,5 +1,18 @@
 [
   {
+    "slug": "silver-and-spice",
+    "title": "Silver and Spice",
+    "medium": "Acrylic on canvas",
+    "size": "11 × 14 in",
+    "year": "2027",
+    "extra": "",
+    "price": 125,
+    "paypal": null,
+    "type": "shop",
+    "photo": "assets/silver-and-spice.webp",
+    "collection": "Food & Still Life Collection"
+  },
+  {
     "slug": "berry-cheesecake",
     "title": "Berry Cheesecake",
     "medium": "Acrylic on canvas",
